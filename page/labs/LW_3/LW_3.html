@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Лабораторна №3 — Макет YouTube</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="page-youtube">
+
+<header class="topbar">
+  <div class="top-left">
+    <button class="menu-btn" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="brand">YouTude</div>
+    <a class="back-link" href="../labsHP.html">⬅ До лабораторних</a>
+  </div>
+
+  <div class="search-bar">
+    <input class="search-input" type="search" placeholder="Пошук">
+    <button class="search-btn">🔍</button>
+  </div>
+
+  <div class="top-right">
+    <button class="icon-btn">➕</button>
+    <button class="icon-btn">🔔</button>
+    <div class="avatar">A</div>
+  </div>
+</header>
+
+<div class="app">
+  <!-- Sidebar -->
+  <nav class="sidebar">
+    <div class="nav-group">
+      <div class="nav-item active"><span>🏠</span> Головна</div>
+      <div class="nav-item"><span>📺</span> Підписки</div>
+      <div class="nav-item"><span>📚</span> Бібліотека</div>
+    </div>
+
+    <div class="nav-small">Категорії</div>
+
+    <div class="nav-group">
+      <div class="nav-item"><span>🎵</span> Музика</div>
+      <div class="nav-item"><span>🎮</span> Ігри</div>
+      <div class="nav-item"><span>📰</span> Новини</div>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <main class="content">
+    <div class="filters">
+      <div class="chip active">Всі</div>
+      <div class="chip">Сьогодні</div>
+      <div class="chip">Прямі трансляції</div>
+      <div class="chip">Навчання</div>
+    </div>
+
+    <section class="grid">
+      <article class="card">
+        <div class="thumb">
+          <span class="duration">12:34</span>
+        </div>
+        <div class="meta">
+          <div class="avatar"></div>
+          <div class="meta-body">
+            <h3 class="title">Приклад назви відео — довгий заголовок</h3>
+            <div class="channel">Канал • 240 тис. • 2 дні тому</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <span class="duration">4:05</span>
+        </div>
+        <div class="meta">
+          <div class="avatar"></div>
+          <div class="meta-body">
+            <h3 class="title">Огляд: як зробити макет інтерфейсу</h3>
+            <div class="channel">DesignLab • 56 тис. • 1 тиждень</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <span class="duration">2:20:11</span>
+        </div>
+        <div class="meta">
+          <div class="avatar"></div>
+          <div class="meta-body">
+            <h3 class="title">Повна трансляція — обговорення технологій</h3>
+            <div class="channel">TechTalk • 3.2 млн • 3 місяці</div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</div>
+
+</body>
+</html>
